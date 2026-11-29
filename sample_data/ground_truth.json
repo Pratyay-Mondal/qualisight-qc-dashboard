@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q001",
+    "file": "part_01_cnc_plate_scratch.png",
+    "sha256": "7fd65c2ce6dfca3547cc17907e45de6e4641b57ea9000563de2c3fbd95ebcc96",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "scratch",
+      "x": 286,
+      "y": 208,
+      "width": 96,
+      "height": 20
+    },
+    "lot": "LOT-2025-001"
+  },
+  {
+    "id": "Q002",
+    "file": "part_02_pcb_dent.png",
+    "sha256": "480a202b09eda44605739d3a9753b72f1ce11a71a3f30c93dc251d4d1ea6ae81",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "dent",
+      "x": 354,
+      "y": 270,
+      "width": 42,
+      "height": 42
+    },
+    "lot": "LOT-2025-002"
+  },
+  {
+    "id": "Q003",
+    "file": "part_03_cnc_plate_misalignment.png",
+    "sha256": "6e28fab20df48058b17f68513021b4dfcc3c296964cb75e1c2c4aafc626b02df",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "misalignment",
+      "x": 424,
+      "y": 174,
+      "width": 54,
+      "height": 62
+    },
+    "lot": "LOT-2025-003"
+  },
+  {
+    "id": "Q004",
+    "file": "part_04_pcb_solder_bridge.png",
+    "sha256": "5bf0c4c470d0093a26680125db33b8963241917ec7512787a37d2354827a4aec",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "solder_bridge",
+      "x": 322,
+      "y": 222,
+      "width": 32,
+      "height": 32
+    },
+    "lot": "LOT-2025-004"
+  },
+  {
+    "id": "Q005",
+    "file": "part_05_pcb_pass.png",
+    "sha256": "2c1acb2c59ae99c845861243aa81bd71a67447f465452257382046329154c54c",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "pass",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "lot": "LOT-2025-005"
+  },
+  {
+    "id": "Q006",
+    "file": "part_06_cnc_plate_scratch.png",
+    "sha256": "44413f8b37b4db5ddee2013b0747e6cb20763ef6974064c8791b64746414adc3",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "scratch",
+      "x": 286,
+      "y": 208,
+      "width": 96,
+      "height": 20
+    },
+    "lot": "LOT-2025-006"
+  },
+  {
+    "id": "Q007",
+    "file": "part_07_cnc_plate_dent.png",
+    "sha256": "f53eba068e6665aff673f1c73b73c384a6fb6f57a1f50ff3c5f7536952c13809",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "dent",
+      "x": 354,
+      "y": 270,
+      "width": 42,
+      "height": 42
+    },
+    "lot": "LOT-2025-007"
+  },
+  {
+    "id": "Q008",
+    "file": "part_08_pcb_misalignment.png",
+    "sha256": "5efbd11d718a8f7bab28e4eca3dd87db35db993ecb04f5dd91364af0cbc36e7b",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "misalignment",
+      "x": 424,
+      "y": 174,
+      "width": 54,
+      "height": 62
+    },
+    "lot": "LOT-2025-008"
+  },
+  {
+    "id": "Q009",
+    "file": "part_09_pcb_solder_bridge.png",
+    "sha256": "31ffda7e5c31554c5ff584592a49cf55af2220a1c5f88104d58d82f43a319266",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "solder_bridge",
+      "x": 322,
+      "y": 222,
+      "width": 32,
+      "height": 32
+    },
+    "lot": "LOT-2025-009"
+  },
+  {
+    "id": "Q010",
+    "file": "part_10_cnc_plate_pass.png",
+    "sha256": "2685bb20439128b09c5fa41622c86e419b3bdbf2cd836a37a04efbad2155e284",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "pass",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "lot": "LOT-2025-010"
+  },
+  {
+    "id": "Q011",
+    "file": "part_11_pcb_scratch.png",
+    "sha256": "836a107fde628875c9c3e76090a62cfefe0bfb16565fd11bfceb1a1ab47e597c",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "scratch",
+      "x": 286,
+      "y": 208,
+      "width": 96,
+      "height": 20
+    },
+    "lot": "LOT-2026-011"
+  },
+  {
+    "id": "Q012",
+    "file": "part_12_cnc_plate_dent.png",
+    "sha256": "bf389516a6e2d9c0006b23bcfd73720ece51c000bccbd2db42778bf61874f041",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "dent",
+      "x": 354,
+      "y": 270,
+      "width": 42,
+      "height": 42
+    },
+    "lot": "LOT-2026-012"
+  },
+  {
+    "id": "Q013",
+    "file": "part_13_cnc_plate_misalignment.png",
+    "sha256": "d58547d1e98793290f1ecfa82be0f0521c0fb74ace005309737cbb5eaa303d63",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "misalignment",
+      "x": 424,
+      "y": 174,
+      "width": 54,
+      "height": 62
+    },
+    "lot": "LOT-2026-013"
+  },
+  {
+    "id": "Q014",
+    "file": "part_14_pcb_solder_bridge.png",
+    "sha256": "780d78d1d823ebfd1ceae23bea0344947bfd951cef38f0541c226959d809ee15",
+    "part": "pcb",
+    "ground_truth": {
+      "class": "solder_bridge",
+      "x": 322,
+      "y": 222,
+      "width": 32,
+      "height": 32
+    },
+    "lot": "LOT-2026-014"
+  },
+  {
+    "id": "Q015",
+    "file": "part_15_cnc_plate_pass.png",
+    "sha256": "a016abfec33edbff34fd5472e5b05ee6761a9dae1ea4aa245d8d0104f1ba5d2c",
+    "part": "cnc_plate",
+    "ground_truth": {
+      "class": "pass",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "lot": "LOT-2026-015"
+  }
+]

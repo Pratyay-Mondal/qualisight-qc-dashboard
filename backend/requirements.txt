@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+websockets
+ultralytics
+onnx
+onnxruntime
+onnxslim
+opencv-python-headless>=4.10,<5
+opencv-python>=4.10,<5
+pillow
+numpy
+pydantic
+httpx
+pytest
+python-multipart

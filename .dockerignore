@@ -1,0 +1,9 @@
+.git
+.DS_Store
+**/__pycache__
+**/.pytest_cache
+backend/.venv
+backend/models
+backend/runs
+frontend/node_modules
+frontend/.next
