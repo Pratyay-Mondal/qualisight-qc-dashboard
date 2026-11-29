@@ -165,3 +165,12 @@ All generated root causes are explicitly hypotheses; supervisors should verify t
 ## Current MVP scope
 
 This is a demo/reference implementation, not a validated safety or regulatory quality system. Known synthetic samples are scored from generated ground truth, and custom uploads use a simple color-segmentation heuristic, optionally combined with a stock YOLO26n checkpoint that is not trained for industrial defect classes. Production use requires representative data, an appropriately trained and independently evaluated model, secure deployment, operator validation, and appropriate quality-system controls.
+
+
+## Dashboard Preview
+
+![QualiSight Edge dashboard in English](docs/screenshots/dashboard-en.png)
+*Live inspection dashboard with KPIs, defect analytics, and audit log.*
+
+![QualiSight Edge dashboard in German](docs/screenshots/dashboard-de.png)
+*German interface with the shift root-cause report.*
