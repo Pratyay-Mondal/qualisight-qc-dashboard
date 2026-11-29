@@ -169,8 +169,10 @@ This is a demo/reference implementation, not a validated safety or regulatory qu
 
 ## Dashboard Preview
 
-![QualiSight Edge dashboard in English](docs/screenshots/dashboard-en.png)
+<img width="1711" height="990" alt="Bildschirmfoto 2026-11-29 um 10 39 18 AM" src="https://github.com/user-attachments/assets/d36854e5-36cc-4617-b90a-0661cdfd2cc5" />
+
 *Live inspection dashboard with KPIs, defect analytics, and audit log.*
 
-![QualiSight Edge dashboard in German](docs/screenshots/dashboard-de.png)
+<img width="1704" height="985" alt="Bildschirmfoto 2026-11-29 um 10 40 12 AM" src="https://github.com/user-attachments/assets/c7a31237-80cc-40b6-8fd0-54d1cf6aa484" />
+
 *German interface with the shift root-cause report.*
